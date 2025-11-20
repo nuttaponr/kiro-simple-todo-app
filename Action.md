@@ -9,19 +9,19 @@ This section demonstrates real-world team collaboration through a structured fou
 **Terminal 1 - Product Manager**
 ```bash
 cd simple-todo-app && \
-q chat --agent product-manager
+kiro-cli chat --agent product-manager
 ```
 
 **Terminal 2 - QA Tester**
 ```bash
 cd simple-todo-app && \
-q chat --agent qa-tester
+kiro-cli chat --agent qa-tester
 ```
 
 **Terminal 3 - Python Developer**
 ```bash
 cd simple-todo-app && \
-q chat --agent python-developer
+kiro-cli chat --agent python-developer
 ```
 
 **Terminal 4 - UAT User (You - Workshop Facilitator)**
@@ -35,7 +35,7 @@ cd simple-todo-app
 ### Terminal Tips
 
 - **To exit an agent:** Type `/quit` or Ctrl+C 2 times
-- **To switch agents:** Exit current agent, then `q chat --agent [agent-name]`
+- **To switch agents:** Exit current agent, then `kiro-cli chat --agent [agent-name]`
 - **If agent fails to load:** Check JSON syntax and file paths
 - **Keep terminals organized:** Label or color-code each terminal window
 
